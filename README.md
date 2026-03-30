@@ -145,5 +145,6 @@ Example of what the file looks like:
 
 ## Author
 
+Rachit Yadav
 First Year B.Tech CSE Student  
 BYOP Project — Python Programming Course
